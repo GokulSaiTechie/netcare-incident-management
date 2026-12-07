@@ -25,3 +25,5 @@ Thumbs.db
 
 # Never upload database credentials or JWT secret
 incident-management/src/main/resources/application.properties
+
+!incident-management/src/main/resources/application.properties
