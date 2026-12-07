@@ -86,13 +86,28 @@ Configure your database credentials and JWT secret locally in the backend's `app
 
 ### 3. Start the backend
 
-```bash
-cd incident-management/incident-management
+**Configure environment variables:**
+
+From the project root folder, create your local `.env` file using the example:
+
+```powershell
+Copy-Item .env.example .env
 ```
 
-Configure the required local properties, then run:
+Open `.env` and replace the placeholder values with your own:
 
-```bash
+```env
+DB_USERNAME=your_mysql_username
+DB_PASSWORD=your_mysql_password
+JWT_SECRET=your_base64_jwt_secret
+```
+
+Save the file. Never upload `.env` to GitHub.
+
+**Run the backend:**
+
+```powershell
+cd incident-management/incident-management
 .\mvnw.cmd spring-boot:run
 ```
 
