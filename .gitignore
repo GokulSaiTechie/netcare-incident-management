@@ -1,0 +1,27 @@
+
+# Java / Maven
+**/target/
+**/*.class
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# Secrets and local configuration
+**/application.properties
+!incident-management/src/main/resources/
+!incident-management/src/main/resources/**
+**/.env
+**/.env.*
+!**/.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Never upload database credentials or JWT secret
+incident-management/src/main/resources/application.properties

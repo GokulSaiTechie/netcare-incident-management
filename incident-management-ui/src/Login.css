@@ -1,0 +1,191 @@
+
+/* NetCare Login & Registration */
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px;
+  background:
+    radial-gradient(circle at 10% 10%, #e2ebff 0, transparent 35%),
+    radial-gradient(circle at 90% 90%, #e5edff 0, transparent 35%),
+    #f4f7fc;
+  font-family: 'Inter', sans-serif;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px;
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(31, 54, 92, 0.10);
+  animation: loginFadeUp 0.7s ease both;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(100deg, #2459e8, #3978f6);
+}
+
+.login-card h1 {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #12213c;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 42px;
+}
+
+.login-card h1::before {
+  content: 'N';
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(135deg, #2459e8, #3978f6);
+  box-shadow: 0 5px 14px rgba(36, 89, 232, 0.2);
+}
+
+.login-card h2 {
+  color: #17243a;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  letter-spacing: -0.6px;
+}
+
+.login-card > p {
+  color: #8491a5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  margin: 28px 0 24px;
+}
+
+.login-card form input {
+  width: 100%;
+  padding: 15px 16px;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  background: #fbfcfe;
+  color: #334155;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.login-card form input::placeholder {
+  color: #a0aabc;
+}
+
+.login-card form input:focus {
+  border-color: #3974f6;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(57, 116, 246, 0.09);
+}
+
+.login-card form button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #2459e8, #3978f6);
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(36, 89, 232, 0.2);
+  transition: all 0.3s ease;
+}
+
+.login-card form button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(36, 89, 232, 0.3);
+}
+
+.login-card form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.login-card .login-error {
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.login-card .switch-button {
+  width: auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #2459e8;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.login-card .switch-button:hover {
+  color: #173eaa;
+  text-decoration: underline;
+}
+
+.login-card > p:last-child {
+  text-align: center;
+  color: #8491a5;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+@keyframes loginFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 20px 15px;
+  }
+
+  .login-card {
+    padding: 30px 23px;
+  }
+
+  .login-card h1 {
+    margin-bottom: 32px;
+  }
+}
